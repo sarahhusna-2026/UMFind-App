@@ -1,0 +1,8 @@
+LOST|1|prada wallet|Wallet|expensive burgundy|dk1|RETURNED|erica
+FOUND|2|montigo miffy water bottle|Bottle|blue with yellow cap|fsktm|RETURNED|erica
+LOST|3|test|Other - testing|test|test|RETURNED|erica
+FOUND|4|luffy|Other - keychain|one piece character keychain|fbec|ACTIVE|erica
+FOUND|5|owala|Bottle|blue with cat sticker|fsktm|RETURNED|ERICA
+LOST|6|water bottle|Bottle|white tyeso bottle|Exam hall|ACTIVE|SARAH
+FOUND|7|bottle|Bottle|white tyeso bottle 750ml|exam hall|ACTIVE|husna
+LOST|8|anime keychain|Other - keychain|one piece luffy keychain|bus stop um centre|ACTIVE|24040371
