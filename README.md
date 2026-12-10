@@ -1,10 +1,10 @@
-UMFind – Campus Lost and Found System
+# UMFind – Campus Lost and Found System
 
 About the Project
 
 UMFind is a Java-based Campus Lost and Found System developed to help university students report, search and claim lost belongings more efficiently.
 
-Features
+## Features
 
 * Student Registration and Login
 * Report Lost and Found Items
@@ -21,13 +21,10 @@ Technologies Used
 * NetBeans IDE
 * Text File Storage (.txt)
 
-How to Run
+### How to Run
 
-1. Download the UMFind application package from the release.
-2. Extract the ZIP file.
-3. Make sure Java is installed.
-4. Open the application JAR file.
-5. Follow the on-screen instructions.
+1. Go to release at the right side screen.
+2. Follow the on-screen instructions.
 
 Project Purpose
 
